@@ -2,25 +2,25 @@
 let userPassword = "";
 // เริ่มเขียนโค้ดตรงนี้
 
+
  function checkPasswordStrength (userPassword) {
     if  (userPassword.length < 6) {
          return "Weak" ;
-    }
-        let userPassword = "Weak" ;
-        console.log(userPassword) 
-    
-
-    if (userPassword.length >= 6 && userPassword.length <= 10) {
+    } else if (userPassword.length >= 6 && userPassword.length <= 10) {
         return "Medium" ;
-    }   
-        let userPassword = "Medium" ;
-        console.log(userPassword);
-    
-
-    if (userPassword.length > 10) {
+    } else (userPassword.length > 10); {
         return "Strong" ;
     }
-       let userPassword = "Strong" ;
-       console.log(userPassword);
                             
  } 
+
+// ทดสอบฟังก์ชันด้วยรหัสผ่านตัวอย่าง
+let userPassword1 = "ssswnalWadqQ"
+console.log(checkPasswordStrength(userPassword1)); 
+    
+let userPassword2 = "TechUp"
+console.log(checkPasswordStrength(userPassword2)); 
+    
+let userPassword3 = "abcde"
+console.log(checkPasswordStrength(userPassword3));
+    

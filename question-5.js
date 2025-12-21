@@ -35,24 +35,32 @@ function calculateTotalPrice(products, promotionCode) {
   for (let i = 0; i < products.length; i++) {
     //มูลค่ารวมของจำนวนสินค้าทั้งหมดในตะกร้าสินค้า = ราคาต่อชิ้น * จำนวนสินค้าคูณกันทั้งหมดชิ้น
     totalPrice += products[i].price * products[i].quantity;
-    
-   // คำนวนมูลค่าพร้อมโค้ดส่วนลด
-  return totalPrice = totalPrice * promotionCode
+  }
+
 
 //ส่วนลดตามเงื่อนไข
-} if (promotionCode === "SALE20") {
+   if (promotionCode === promotionCode20Percent) {
       totalPrice = totalPrice * 0.8;
 
-    } else if (promotionCode === "SALE50") {
+    } else if (promotionCode === promotionCode50Perdcent) {
       totalPrice = totalPrice * 0.5;      
 
     } else {
       totalPrice = totalPrice;  
     }
-
+    
     return totalPrice;
   }
 
-   let totalPrice = totalPrice * promotionCode 
 
-  console.log("มูลค่ารวมของจำนวนสินค้าทั้งหมดในตะกร้าสินค้า: " + totalPrice + "บาท");
+  // เรียกใช้ฟังก์ชัน
+const result = calculateTotalPrice(products, "SALE20");
+console.log("มูลค่ารวมของจำนวนสินค้าทั้งหมดในตะกร้าสินค้า: " + result + " บาท");
+
+const result2 = calculateTotalPrice(products, "SALE50");
+console.log("มูลค่ารวมของจำนวนสินค้าทั้งหมดในตะกร้าสินค้า: " + result2 + " บาท");
+
+const result3 = calculateTotalPrice(products, "");
+console.log("มูลค่ารวมของจำนวนสินค้าทั้งหมดในตะกร้าสินค้า: " + result3 + " บาท");
+  
+

@@ -6,16 +6,19 @@ const inventory = [
 ];
 // เริ่มเขียนโค้ดตรงนี้
 //เขียนโปรแกรมในการหาสินค้าที่มีจำนวนต่ำที่สุดในคลังสินค้า
+
 function findMinQuantityItem(inventory) {
   let minQuantityItem = inventory[0];
-}
-  for (let i = 1; i < inventory.length; i++) {
-}
-  if (inventory[i].quantity < findMinQuantityItem.quantity) {
-    findMinQuantityItem = inventory[i];
-    
-    return findMinQuantityItem;
-  }
 
-  console.log("สินค้าที่มีจำนวนต่ำที่สุดในคลังสินค้าคือ: " + findMinQuantityItem.name + " ซึ่งมีจำนวน: " + " " + findMinQuantityItem.quantity + " " + "ชิ้น");
-  
+  for (let i = 1; i < inventory.length; i++) {
+
+  if (inventory[i].quantity < minQuantityItem.quantity) {
+    minQuantityItem = inventory[i];
+  }
+} 
+    return minQuantityItem;
+}
+
+// เรียกใช้ฟังก์ชัน
+const result = findMinQuantityItem(inventory);
+console.log(`สินค้าที่มีจำนวนต่ำที่สุดในคลังสินค้าคือ ${result.name} ซึ่งมี ${result.quantity} ชิ้น`);
