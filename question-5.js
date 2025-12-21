@@ -52,7 +52,6 @@ function calculateTotalPrice(products, promotionCode) {
     return totalPrice;
   }
 
-
   // เรียกใช้ฟังก์ชัน
 const result = calculateTotalPrice(products, "SALE20");
 console.log("มูลค่ารวมของจำนวนสินค้าทั้งหมดในตะกร้าสินค้า: " + result + " บาท");

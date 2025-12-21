@@ -14,7 +14,7 @@ let userPassword = "";
                             
  } 
 
-// ทดสอบฟังก์ชันด้วยรหัสผ่านตัวอย่าง
+// ทดสอบฟังก์ชันด้วยรหัสผ่านตัวอย่า'
 let userPassword1 = "ssswnalWadqQ"
 console.log(checkPasswordStrength(userPassword1)); 
     
